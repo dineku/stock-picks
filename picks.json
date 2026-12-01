@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T18:11:35+05:30",
-  "as_of": "2026-11-30",
+  "generated_at": "2026-12-02T01:41:48+05:30",
+  "as_of": "2026-12-01",
   "picks": [
     {
       "symbol": "DELTACORP",
@@ -10,7 +10,7 @@
       "target": 101.39,
       "risk_pct": 9.22,
       "rsi": 61.8,
-      "vol_ratio": 9.95,
+      "vol_ratio": 9.96,
       "style": "Delivery / swing (days to weeks)",
       "reasons": [
         "Strong uptrend (price > 50DMA > 200DMA)",
@@ -54,6 +54,23 @@
       ]
     },
     {
+      "symbol": "BHARATSE",
+      "score": 5,
+      "entry": 216.66,
+      "stop_loss": 206.02,
+      "target": 237.94,
+      "risk_pct": 4.91,
+      "rsi": 60.2,
+      "vol_ratio": 4.41,
+      "style": "Delivery / swing (days to weeks)",
+      "reasons": [
+        "Strong uptrend (price > 50DMA > 200DMA)",
+        "Healthy momentum (RSI 60)",
+        "Higher than usual volume (4.4x)",
+        "Near 20-day high (breakout zone)"
+      ]
+    },
+    {
       "symbol": "DOLPHIN",
       "score": 5,
       "entry": 658.5,
@@ -66,23 +83,6 @@
       "reasons": [
         "Strong uptrend (price > 50DMA > 200DMA)",
         "Healthy momentum (RSI 57)",
-        "Higher than usual volume (4.4x)",
-        "Near 20-day high (breakout zone)"
-      ]
-    },
-    {
-      "symbol": "BHARATSE",
-      "score": 5,
-      "entry": 216.66,
-      "stop_loss": 206.02,
-      "target": 237.94,
-      "risk_pct": 4.91,
-      "rsi": 60.2,
-      "vol_ratio": 4.4,
-      "style": "Delivery / swing (days to weeks)",
-      "reasons": [
-        "Strong uptrend (price > 50DMA > 200DMA)",
-        "Healthy momentum (RSI 60)",
         "Higher than usual volume (4.4x)",
         "Near 20-day high (breakout zone)"
       ]
@@ -146,7 +146,7 @@
       "target": 1686.06,
       "risk_pct": 3.59,
       "rsi": 53.6,
-      "vol_ratio": 2.65,
+      "vol_ratio": 2.66,
       "style": "Delivery / swing (days to weeks)",
       "reasons": [
         "Strong uptrend (price > 50DMA > 200DMA)",
@@ -163,7 +163,7 @@
       "target": 201.92,
       "risk_pct": 2.96,
       "rsi": 62.5,
-      "vol_ratio": 2.59,
+      "vol_ratio": 2.6,
       "style": "Delivery / swing (days to weeks)",
       "reasons": [
         "Strong uptrend (price > 50DMA > 200DMA)",
@@ -496,6 +496,15 @@
       "sma200": 278.93,
       "rsi": 69.4,
       "atr": 6.8,
+      "date": "2026-11-30"
+    },
+    "RELIANCE": {
+      "close": 1383.4,
+      "sma20": 1338.57,
+      "sma50": 1255.85,
+      "sma200": 1319.31,
+      "rsi": 67.6,
+      "atr": 27.94,
       "date": "2026-11-30"
     },
     "SBILIFE": {
@@ -3148,7 +3157,7 @@
       "close": 12774.0,
       "sma20": 12171.25,
       "sma50": 12359.7,
-      "sma200": 12603.61,
+      "sma200": 12603.62,
       "rsi": 63.5,
       "atr": 282.5,
       "date": "2026-11-30"
@@ -5782,13 +5791,13 @@
       "date": "2026-11-30"
     },
     "ZODIAC": {
-      "close": 196.98,
-      "sma20": 205.97,
-      "sma50": 208.53,
-      "sma200": 252.72,
-      "rsi": 42.2,
-      "atr": 9.35,
-      "date": "2026-11-30"
+      "close": 196.4,
+      "sma20": 204.9,
+      "sma50": 208.05,
+      "sma200": 252.36,
+      "rsi": 41.8,
+      "atr": 8.85,
+      "date": "2026-12-01"
     },
     "ACC": {
       "close": 1252.7,
@@ -8158,13 +8167,13 @@
       "date": "2026-11-30"
     },
     "PHARMABEES": {
-      "close": 30.09,
-      "sma20": 29.02,
-      "sma50": 27.83,
-      "sma200": 25.74,
-      "rsi": 72.0,
-      "atr": 0.99,
-      "date": "2026-11-30"
+      "close": 30.46,
+      "sma20": 29.15,
+      "sma50": 27.9,
+      "sma200": 25.78,
+      "rsi": 74.9,
+      "atr": 0.96,
+      "date": "2026-12-01"
     },
     "GOLDBEES": {
       "close": 102.42,
@@ -8257,13 +8266,13 @@
       "date": "2026-11-30"
     },
     "CONSUMBEES": {
-      "close": 137.56,
-      "sma20": 133.39,
-      "sma50": 127.54,
-      "sma200": 127.78,
-      "rsi": 66.6,
-      "atr": 2.7,
-      "date": "2026-11-30"
+      "close": 137.66,
+      "sma20": 134.03,
+      "sma50": 127.75,
+      "sma200": 127.81,
+      "rsi": 66.8,
+      "atr": 2.69,
+      "date": "2026-12-01"
     },
     "MOM100": {
       "close": 67.84,
