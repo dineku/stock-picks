@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T23:01:21+05:30",
-  "as_of": "2026-12-10",
+  "generated_at": "2026-12-12T00:23:55+05:30",
+  "as_of": "2026-12-11",
   "picks": [
     {
       "symbol": "SHANTIGEAR",
@@ -49,7 +49,7 @@
       "reasons": [
         "Strong uptrend (price > 50DMA > 200DMA)",
         "Healthy momentum (RSI 59)",
-        "Higher than usual volume (4.7x)",
+        "Higher than usual volume (4.8x)",
         "Near 20-day high (breakout zone)"
       ]
     },
@@ -129,7 +129,7 @@
       "target": 2729.51,
       "risk_pct": 5.5,
       "rsi": 50.7,
-      "vol_ratio": 3.38,
+      "vol_ratio": 3.36,
       "style": "Delivery / swing (days to weeks)",
       "reasons": [
         "Strong uptrend (price > 50DMA > 200DMA)",
@@ -163,12 +163,12 @@
       "target": 2006.57,
       "risk_pct": 3.29,
       "rsi": 49.5,
-      "vol_ratio": 2.55,
+      "vol_ratio": 2.54,
       "style": "Delivery / swing (days to weeks)",
       "reasons": [
         "Strong uptrend (price > 50DMA > 200DMA)",
         "Healthy momentum (RSI 50)",
-        "Higher than usual volume (2.6x)",
+        "Higher than usual volume (2.5x)",
         "Near 20-day high (breakout zone)"
       ]
     }
@@ -3163,13 +3163,13 @@
       "date": "2026-12-10"
     },
     "MAHSCOOTER": {
-      "close": 12745.0,
-      "sma20": 12423.15,
-      "sma50": 12278.86,
-      "sma200": 12577.56,
-      "rsi": 61.2,
-      "atr": 292.36,
-      "date": "2026-12-09"
+      "close": 12808.0,
+      "sma20": 12462.0,
+      "sma50": 12273.98,
+      "sma200": 12574.19,
+      "rsi": 63.0,
+      "atr": 293.5,
+      "date": "2026-12-10"
     },
     "MINDACORP": {
       "close": 709.3,
@@ -5800,13 +5800,13 @@
       "date": "2026-12-10"
     },
     "ZODIAC": {
-      "close": 190.04,
-      "sma20": 199.87,
-      "sma50": 203.46,
-      "sma200": 249.41,
-      "rsi": 37.0,
-      "atr": 7.47,
-      "date": "2026-12-10"
+      "close": 188.15,
+      "sma20": 198.39,
+      "sma50": 202.84,
+      "sma200": 249.0,
+      "rsi": 35.2,
+      "atr": 7.24,
+      "date": "2026-12-11"
     },
     "ACC": {
       "close": 1175.6,
@@ -7096,12 +7096,12 @@
       "date": "2026-12-10"
     },
     "PATANJALI": {
-      "close": 394.55,
-      "sma20": 402.92,
-      "sma50": 384.18,
-      "sma200": 411.06,
+      "close": 393.3,
+      "sma20": 401.64,
+      "sma50": 382.96,
+      "sma200": 409.76,
       "rsi": 48.9,
-      "atr": 9.37,
+      "atr": 9.35,
       "date": "2026-12-10"
     },
     "PGHH": {
@@ -8176,13 +8176,13 @@
       "date": "2026-12-10"
     },
     "PHARMABEES": {
-      "close": 31.14,
-      "sma20": 29.97,
-      "sma50": 28.35,
-      "sma200": 26.06,
-      "rsi": 76.7,
-      "atr": 1.01,
-      "date": "2026-12-10"
+      "close": 31.16,
+      "sma20": 30.05,
+      "sma50": 28.43,
+      "sma200": 26.1,
+      "rsi": 76.8,
+      "atr": 1.06,
+      "date": "2026-12-11"
     },
     "GOLDBEES": {
       "close": 105.45,
@@ -8275,13 +8275,13 @@
       "date": "2026-12-10"
     },
     "CONSUMBEES": {
-      "close": 137.07,
-      "sma20": 136.31,
-      "sma50": 128.96,
-      "sma200": 127.98,
-      "rsi": 61.9,
-      "atr": 2.28,
-      "date": "2026-12-10"
+      "close": 138.44,
+      "sma20": 136.54,
+      "sma50": 129.2,
+      "sma200": 128.01,
+      "rsi": 65.8,
+      "atr": 2.35,
+      "date": "2026-12-11"
     },
     "MOM100": {
       "close": 67.23,
