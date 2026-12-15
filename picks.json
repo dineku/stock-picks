@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T23:44:25+05:30",
-  "as_of": "2026-12-14",
+  "generated_at": "2026-12-16T03:56:42+05:30",
+  "as_of": "2026-12-15",
   "picks": [
     {
       "symbol": "HLEGLAS",
@@ -78,12 +78,12 @@
       "target": 1423.28,
       "risk_pct": 6.52,
       "rsi": 60.4,
-      "vol_ratio": 1.77,
+      "vol_ratio": 1.74,
       "style": "Delivery / swing (days to weeks)",
       "reasons": [
         "Strong uptrend (price > 50DMA > 200DMA)",
         "Healthy momentum (RSI 60)",
-        "Higher than usual volume (1.8x)",
+        "Higher than usual volume (1.7x)",
         "Near 20-day high (breakout zone)"
       ]
     },
@@ -105,23 +105,6 @@
       ]
     },
     {
-      "symbol": "HINDPETRO",
-      "score": 5,
-      "entry": 389.95,
-      "stop_loss": 377.8,
-      "target": 414.25,
-      "risk_pct": 3.12,
-      "rsi": 57.0,
-      "vol_ratio": 1.57,
-      "style": "Delivery / swing (days to weeks)",
-      "reasons": [
-        "Strong uptrend (price > 50DMA > 200DMA)",
-        "Healthy momentum (RSI 57)",
-        "Higher than usual volume (1.6x)",
-        "Near 20-day high (breakout zone)"
-      ]
-    },
-    {
       "symbol": "VMART",
       "score": 5,
       "entry": 797.85,
@@ -139,6 +122,23 @@
       ]
     },
     {
+      "symbol": "HINDPETRO",
+      "score": 5,
+      "entry": 389.95,
+      "stop_loss": 377.8,
+      "target": 414.25,
+      "risk_pct": 3.12,
+      "rsi": 57.0,
+      "vol_ratio": 1.55,
+      "style": "Delivery / swing (days to weeks)",
+      "reasons": [
+        "Strong uptrend (price > 50DMA > 200DMA)",
+        "Healthy momentum (RSI 57)",
+        "Higher than usual volume (1.6x)",
+        "Near 20-day high (breakout zone)"
+      ]
+    },
+    {
       "symbol": "DLF",
       "score": 5,
       "entry": 799.8,
@@ -146,7 +146,7 @@
       "target": 856.8,
       "risk_pct": 3.56,
       "rsi": 62.2,
-      "vol_ratio": 1.49,
+      "vol_ratio": 1.46,
       "style": "Delivery / swing (days to weeks)",
       "reasons": [
         "Strong uptrend (price > 50DMA > 200DMA)",
@@ -163,7 +163,7 @@
       "target": 11512.86,
       "risk_pct": 4.14,
       "rsi": 54.5,
-      "vol_ratio": 1.39,
+      "vol_ratio": 1.36,
       "style": "Delivery / swing (days to weeks)",
       "reasons": [
         "Strong uptrend (price > 50DMA > 200DMA)",
@@ -3163,13 +3163,13 @@
       "date": "2026-12-14"
     },
     "MAHSCOOTER": {
-      "close": 12824.0,
-      "sma20": 12501.6,
-      "sma50": 12274.38,
-      "sma200": 12570.17,
-      "rsi": 63.5,
-      "atr": 278.43,
-      "date": "2026-12-11"
+      "close": 12835.0,
+      "sma20": 12545.55,
+      "sma50": 12284.26,
+      "sma200": 12566.12,
+      "rsi": 63.8,
+      "atr": 283.07,
+      "date": "2026-12-14"
     },
     "MINDACORP": {
       "close": 780.6,
@@ -4757,12 +4757,12 @@
     },
     "HINDWAREAP": {
       "close": 196.54,
-      "sma20": 170.42,
-      "sma50": 170.18,
-      "sma200": 203.63,
+      "sma20": 171.66,
+      "sma50": 170.71,
+      "sma200": 203.42,
       "rsi": 72.6,
-      "atr": 9.5,
-      "date": "2026-12-11"
+      "atr": 9.08,
+      "date": "2026-12-14"
     },
     "HITECH": {
       "close": 77.19,
@@ -5800,13 +5800,13 @@
       "date": "2026-12-14"
     },
     "ZODIAC": {
-      "close": 187.87,
-      "sma20": 197.03,
-      "sma50": 202.43,
-      "sma200": 248.56,
-      "rsi": 34.9,
-      "atr": 7.45,
-      "date": "2026-12-14"
+      "close": 188.01,
+      "sma20": 196.17,
+      "sma50": 201.86,
+      "sma200": 248.18,
+      "rsi": 35.2,
+      "atr": 6.93,
+      "date": "2026-12-15"
     },
     "ACC": {
       "close": 1171.5,
@@ -8176,13 +8176,13 @@
       "date": "2026-12-14"
     },
     "PHARMABEES": {
-      "close": 31.43,
-      "sma20": 30.15,
-      "sma50": 28.5,
-      "sma200": 26.14,
-      "rsi": 79.1,
+      "close": 31.85,
+      "sma20": 30.3,
+      "sma50": 28.59,
+      "sma200": 26.19,
+      "rsi": 82.0,
       "atr": 1.11,
-      "date": "2026-12-14"
+      "date": "2026-12-15"
     },
     "GOLDBEES": {
       "close": 103.17,
@@ -8275,13 +8275,13 @@
       "date": "2026-12-14"
     },
     "CONSUMBEES": {
-      "close": 137.54,
-      "sma20": 136.76,
-      "sma50": 129.45,
-      "sma200": 128.04,
-      "rsi": 61.3,
-      "atr": 2.46,
-      "date": "2026-12-14"
+      "close": 138.54,
+      "sma20": 136.93,
+      "sma50": 129.75,
+      "sma200": 128.08,
+      "rsi": 64.3,
+      "atr": 2.39,
+      "date": "2026-12-15"
     },
     "MOM100": {
       "close": 67.26,
